@@ -4,29 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Do Zero ao Primeiro Produto Digital com IA | Breno Souza (Enigma)</title>
-  <meta name="description" content="Aprenda a criar, precificar e vender seu primeiro produto digital com IA, mesmo começando do zero. Um guia prático para tirar a ideia do papel e fazer sua primeira venda.">
-  <meta name="theme-color" content="#6B4CF1">
+  <meta name="description" content="Aprenda a criar, precificar e vender seu primeiro produto digital com IA, mesmo começando do zero. Guia prático, em português, com prompts prontos e plano de 7 dias.">
+  <meta name="theme-color" content="#060114">
   <meta property="og:title" content="Do Zero ao Primeiro Produto Digital com IA">
   <meta property="og:description" content="Crie, precifique e venda seu primeiro produto digital com IA e redes sociais — passo a passo, em português, sem enrolação.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter+Tight:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page-bg" aria-hidden="true">
-    <span class="orb orb-a"></span>
-    <span class="orb orb-b"></span>
+  <div class="ambient" aria-hidden="true">
+    <span class="glow glow-a"></span>
+    <span class="glow glow-b"></span>
+    <span class="grain"></span>
   </div>
 
-  <header class="site-header">
+  <header class="topbar">
     <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="Início">
-        <span class="brand-mark">E</span>
-        <span class="brand-name">Enigma<span class="brand-sep">·</span><span class="brand-muted">Breno Souza</span></span>
+      <a class="logo" href="#top" aria-label="Início">
+        <span class="logo-mark">E</span>
+        <span class="logo-text">ENIGMA<small>Breno Souza</small></span>
       </a>
-      <a class="btn btn-ghost btn-small" href="#oferta" data-cta="nav">Garantir meu acesso</a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#entregaveis">O que recebe</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <a class="btn btn-magenta btn-sm" href="#oferta" data-cta="nav">Garantir acesso <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
@@ -35,231 +41,152 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow reveal"><span class="eyebrow-dot"></span>Guia prático · Acesso imediato</p>
-          <h1 class="reveal">
-            Pare de só consumir.
-            <span class="text-accent">Venda seu primeiro produto digital com IA.</span>
-          </h1>
-          <p class="hero-lead reveal">
-            O passo a passo para tirar sua ideia da cabeça, montar seu produto e fazer sua primeira oferta na Cakto — mesmo começando do zero, sem audiência e sem saber por onde começar.
-          </p>
+          <p class="kicker reveal"><span class="kicker-dot"></span>Guia prático · Acesso imediato · Edição 2026</p>
+          <h1 class="reveal">Sua ideia não precisa ficar parada.<br>Ela precisa de um <span class="hl">método.</span></h1>
+          <p class="lede reveal">Do zero ao primeiro produto digital com IA: um passo a passo para criar, precificar e vender — mesmo começando sem audiência, sem experiência e sem saber por onde entrar.</p>
 
-          <ul class="hero-bullets reveal">
-            <li>
-              <span class="bullet-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span>Saia do zero com um <strong>plano de 7 dias</strong> para colocar seu produto no ar</span>
-            </li>
-            <li>
-              <span class="bullet-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span>Use <strong>50 prompts de IA</strong> para criar, precificar e divulgar sem travar</span>
-            </li>
-            <li>
-              <span class="bullet-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span>Aprenda a vender na Cakto e nas redes sociais de forma simples e profissional</span>
-            </li>
-          </ul>
-
-          <div class="hero-offer reveal">
-            <div class="hero-price">
-              <span class="hero-price-label">Oferta de lançamento</span>
-              <div class="hero-price-values">
-                <span class="hero-price-old" id="hero-price-old">R$ 97</span>
-                <span class="hero-price-now" id="hero-price-now">R$ 47</span>
-              </div>
+          <div class="price-ribbon reveal">
+            <div class="price-ribbon-values">
+              <span class="price-ribbon-old">de <s id="hero-price-old">R$ 97</s></span>
+              <strong id="hero-price-now">R$ 47</strong>
             </div>
-            <div class="hero-cta">
-              <a class="btn btn-primary" href="#oferta" data-cta="hero">
-                Quero garantir meu acesso
-                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-              <p class="cta-note">Compra segura · Acesso imediato no e-mail</p>
-            </div>
+            <span class="ribbon-tag">preço de lançamento</span>
           </div>
 
-          <div class="trust-row reveal">
-            <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 3 7.4 7 9 4-1.6 7-4.6 7-9V6l-7-3Z" stroke="currentColor" stroke-width="1.6"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Pagamento 100% seguro</span>
-            <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Chega no e-mail na hora</span>
-            <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z" stroke="currentColor" stroke-width="1.6"/><path d="M8 9h8M8 13h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Passo a passo, sem enrolação</span>
+          <div class="hero-actions reveal">
+            <a class="btn btn-magenta btn-lg" href="#oferta" data-cta="hero">Quero começar hoje <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-outline btn-lg" href="#conteudo">Ver o conteúdo</a>
+          </div>
+
+          <ul class="hero-points reveal">
+            <li><span aria-hidden="true">✓</span> Plano de <strong>7 dias</strong> para sair da ideia e colocar no ar</li>
+            <li><span aria-hidden="true">✓</span> <strong>50+ prompts</strong> de IA prontos para copiar e adaptar</li>
+            <li><span aria-hidden="true">✓</span> Cakto, redes sociais e precificação sem complicação</li>
+          </ul>
+
+          <div class="hero-trust reveal">
+            <span>Pagamento seguro</span>
+            <span>Acesso no e-mail</span>
+            <span>Feito para iniciantes</span>
           </div>
         </div>
 
-        <div class="hero-visual reveal">
-          <div class="product-frame">
-            <div class="product-glow" aria-hidden="true"></div>
-            <figure class="ebook-mockup">
-              <div class="ebook-cover">
-                <div class="cover-top">
-                  <span class="cover-brand">Método Produto Digital</span>
-                  <span class="cover-badge">Guia 2026</span>
-                </div>
-                <div class="cover-center">
-                  <p class="cover-kicker">Ebook prático</p>
-                  <h2 class="cover-title">Do zero ao<br>primeiro produto<br><span class="cover-accent">digital com IA</span></h2>
-                  <p class="cover-sub">Crie, precifique e venda — sem complicação.</p>
-                </div>
-                <div class="cover-bottom">
-                  <div class="cover-metrics">
-                    <span><strong>7</strong> dias</span>
-                    <span><strong>50+</strong> prompts</span>
-                    <span><strong>17</strong> capítulos</span>
-                  </div>
-                  <p class="cover-author">Breno Souza <span>|</span> Enigma</p>
-                </div>
-              </div>
-              <div class="ebook-spine" aria-hidden="true"></div>
-              <div class="ebook-pages" aria-hidden="true"></div>
-            </figure>
-
-            <div class="float-card float-card-a">
-              <span class="float-label">Dentro do guia</span>
-              <strong>O plano de 7 dias</strong>
-              <p>para tirar seu produto do papel</p>
+        <div class="hero-art reveal">
+          <div class="poster">
+            <div class="poster-top">
+              <span>MÉTODO / 01</span>
+              <span class="poster-chip">PDF · 55 páginas</span>
             </div>
-            <div class="float-card float-card-b">
-              <span class="float-icon" aria-hidden="true">✓</span>
-              <div>
-                <strong>Feito para iniciantes</strong>
-                <p>passo a passo, do começo ao fim</p>
-              </div>
+            <div class="poster-main">
+              <p class="poster-kicker">Ebook prático</p>
+              <h2>DO ZERO AO<br>PRIMEIRO<br><span>PRODUTO DIGITAL</span><br>COM IA</h2>
+              <p class="poster-sub">Crie. Precifique. Publique. Venda.</p>
             </div>
+            <div class="poster-bottom">
+              <div><strong>17</strong><small>capítulos</small></div>
+              <div><strong>50+</strong><small>prompts</small></div>
+              <div><strong>7</strong><small>dias</small></div>
+            </div>
+            <div class="poster-stamp" aria-hidden="true">PRONTO<br>PARA VENDER</div>
+          </div>
+          <div class="float-note note-a">
+            <span class="note-tag">DENTRO DO GUIA</span>
+            <strong>O plano de 7 dias</strong>
+            <p>do zero ao produto no ar</p>
+          </div>
+          <div class="float-note note-b">
+            <span class="note-check" aria-hidden="true">✓</span>
+            <div><strong>Sem enrolação</strong><p>linguagem simples, passo a passo</p></div>
           </div>
         </div>
       </div>
-      <a class="scroll-hint" href="#dor" aria-label="Rolar para ver mais">
-        <span>ver como funciona</span>
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-      </a>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>CRIE COM IA</span><i>✦</i><span>PRECIFIQUE SEM ACHISMO</span><i>✦</i><span>PUBLIQUE NA CAKTO</span><i>✦</i><span>DIVULGUE NAS REDES</span><i>✦</i>
+          <span>CRIE COM IA</span><i>✦</i><span>PRECIFIQUE SEM ACHISMO</span><i>✦</i><span>PUBLIQUE NA CAKTO</span><i>✦</i><span>DIVULGUE NAS REDES</span><i>✦</i>
+        </div>
+      </div>
     </section>
-    <!-- DOR / IDENTIFICAÇÃO -->
-    <section class="section section-soft" id="dor">
+
+    <!-- IDENTIFICAÇÃO -->
+    <section class="sheet sheet-light" id="dor">
       <div class="wrap">
-        <div class="section-head section-head-split reveal">
-          <div>
-            <p class="eyebrow">Isso parece com você?</p>
-            <h2>Você não precisa de mais uma ideia.<br><span class="text-accent">Precisa de um caminho.</span></h2>
-          </div>
-          <p class="section-lead">A maioria das pessoas trava antes de começar — não por falta de capacidade, mas por falta de direção clara.</p>
+        <div class="intro reveal">
+          <p class="kicker kicker-dark">Se isso parece com você</p>
+          <h2>Você já tem a ideia.<br><span>O que falta é um caminho claro.</span></h2>
+          <p class="intro-lead">A maioria das pessoas trava antes de começar — não por falta de capacidade, mas por falta de direção.</p>
         </div>
 
         <div class="pain-grid">
-          <article class="pain-card reveal">
-            <div class="pain-icon">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 7h8M8 12h8M8 17h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M6 3.5h9l3 3V20a.5.5 0 0 1-.5.5h-12A.5.5 0 0 1 5 20V4a.5.5 0 0 1 .5-.5Z" stroke="currentColor" stroke-width="1.7"/></svg>
-            </div>
+          <article class="pain reveal">
+            <span class="pain-num">01</span>
             <h3>Muita informação, pouca ação</h3>
             <p>Você consome conteúdo sobre renda digital, mas na hora de executar não sabe por onde começar.</p>
           </article>
-          <article class="pain-card reveal">
-            <div class="pain-icon">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v4m0 10v4M3 12h4m10 0h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/></svg>
-            </div>
+          <article class="pain reveal">
+            <span class="pain-num">02</span>
             <h3>A IA confunde mais do que ajuda</h3>
-            <p>Todo mundo fala de IA, mas ninguém mostra como usar de forma prática para criar algo que realmente venda.</p>
+            <p>Todo mundo fala de inteligência artificial, mas quase ninguém mostra como usá-la para criar algo que realmente venda.</p>
           </article>
-          <article class="pain-card reveal">
-            <div class="pain-icon">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/></svg>
-            </div>
-            <h3>Medo de fazer errado</h3>
+          <article class="pain reveal">
+            <span class="pain-num">03</span>
+            <h3>Medo de errar na hora de vender</h3>
             <p>Preço, plataforma, página, divulgação… parece muita coisa e você acaba deixando para depois.</p>
           </article>
         </div>
 
         <div class="bridge reveal">
-          <p><strong>A verdade:</strong> você não precisa de mais tempo, nem de mais sorte — precisa de um caminho claro. Esse ebook é o atalho que faltava entre a ideia e a sua primeira venda.</p>
-          <a class="btn btn-primary bridge-cta" href="#oferta" data-cta="bridge">Quero esse caminho</a>
+          <p><strong>A verdade:</strong> você não precisa de mais tempo nem de mais sorte. Precisa de um mapa que transforme sua ideia em algo publicável. É exatamente isso que este ebook entrega.</p>
+          <a class="btn btn-dark" href="#oferta" data-cta="bridge">Quero esse mapa <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
 
-    <!-- O QUE VAI APRENDER / MÓDULOS -->
-    <section class="section" id="conteudo">
+    <!-- CONTEÚDO -->
+    <section class="section section-dark" id="conteudo">
       <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow">O que você vai aprender</p>
-          <h2>Um mapa completo, do zero à <span class="text-accent">primeira venda</span></h2>
-          <p class="section-lead">17 capítulos práticos divididos em 5 partes. Sem teoria solta: cada etapa te diz o que fazer, como fazer e o que evitar.</p>
+        <div class="intro intro-light reveal">
+          <p class="kicker">O que você vai aprender</p>
+          <h2>17 capítulos. <span>Um começo de verdade.</span></h2>
+          <p class="intro-lead">Sem teoria solta: cada etapa te diz o que fazer, como fazer e o que evitar. Você avança com clareza, do primeiro rascunho à primeira oferta.</p>
         </div>
 
-        <div class="modules-grid">
-          <article class="module-card reveal">
-            <div class="module-top">
-              <span class="module-num">01</span>
-              <span class="module-tag">Fundamentos</span>
-            </div>
-            <h3>O produto certo para começar</h3>
-            <p>Entenda o jogo dos produtos digitais, escolha seu nicho e defina um formato que você consegue lançar rápido.</p>
-          </article>
-          <article class="module-card reveal">
-            <div class="module-top">
-              <span class="module-num">02</span>
-              <span class="module-tag">Criação com IA</span>
-            </div>
-            <h3>Seu produto pronto em 7 dias</h3>
-            <p>Use a IA como assistente para estruturar, escrever e montar um material profissional — sem travar na tela em branco.</p>
-          </article>
-          <article class="module-card reveal">
-            <div class="module-top">
-              <span class="module-num">03</span>
-              <span class="module-tag">Oferta &amp; preço</span>
-            </div>
-            <h3>Preço e página que fazem sentido</h3>
-            <p>Aprenda a precificar sem achismo e a montar uma oferta que mostra valor de verdade (sem promessas exageradas).</p>
-          </article>
-          <article class="module-card reveal">
-            <div class="module-top">
-              <span class="module-num">04</span>
-              <span class="module-tag">Cakto &amp; vendas</span>
-            </div>
-            <h3>Do cadastro à primeira venda</h3>
-            <p>Configure seu produto na Cakto, organize a entrega e prepare tudo para receber pagamentos com segurança.</p>
-          </article>
-          <article class="module-card reveal">
-            <div class="module-top">
-              <span class="module-num">05</span>
-              <span class="module-tag">Marketing</span>
-            </div>
-            <h3>Conteúdo que atrai compradores</h3>
-            <p>Estruture seu perfil e publique conteúdos que geram interesse e confiança — mesmo com poucos seguidores.</p>
-          </article>
-          <article class="module-card reveal">
-            <div class="module-top">
-              <span class="module-num">06</span>
-              <span class="module-tag">Escala</span>
-            </div>
-            <h3>Consistência sem depender de sorte</h3>
-            <p>Um plano de 30 dias, métricas simples e os erros que fazem a maioria desistir (para você não cair neles).</p>
-          </article>
+        <div class="chapter-grid">
+          <article class="chapter reveal"><span>01</span><p class="chapter-label">Fundamentos</p><h3>O produto certo para começar</h3><p>Entenda os formatos, escolha seu nicho e defina algo que você consegue lançar rápido.</p></article>
+          <article class="chapter reveal"><span>02</span><p class="chapter-label">Criação com IA</p><h3>Seu produto pronto em 7 dias</h3><p>Use a IA como assistente para estruturar, escrever e montar um material profissional.</p></article>
+          <article class="chapter reveal"><span>03</span><p class="chapter-label">Oferta & preço</p><h3>Preço e página que fazem sentido</h3><p>Precifique sem achismo e monte uma oferta que comunica valor sem exagero.</p></article>
+          <article class="chapter reveal"><span>04</span><p class="chapter-label">Cakto & vendas</p><h3>Do cadastro à primeira venda</h3><p>Configure seu produto, organize a entrega e prepare tudo para receber pagamentos.</p></article>
+          <article class="chapter reveal"><span>05</span><p class="chapter-label">Marketing</p><h3>Conteúdo que atrai compradores</h3><p>Estruture seu perfil e publique conteúdos que geram interesse e confiança.</p></article>
+          <article class="chapter reveal"><span>06</span><p class="chapter-label">Consistência</p><h3>Plano de 30 dias sem depender de sorte</h3><p>Métricas simples, calendário de conteúdo e os erros que fazem a maioria desistir.</p></article>
         </div>
       </div>
     </section>
-    <!-- PARA QUEM É / NÃO É -->
-    <section class="section section-soft" id="para-quem">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow">Para quem é</p>
-          <h2>Clareza também é dizer <span class="text-accent">para quem não é</span></h2>
-          <p class="section-lead">Este guia foi feito para quem quer construir algo real — no seu ritmo, com os pés no chão.</p>
-        </div>
 
+    <!-- PARA QUEM É -->
+    <section class="sheet sheet-tint" id="para-quem">
+      <div class="wrap">
+        <div class="intro reveal">
+          <p class="kicker kicker-dark">Para quem é — e para quem não é</p>
+          <h2>Clareza também é dizer <span>"não é para todo mundo".</span></h2>
+        </div>
         <div class="fit-grid">
-          <article class="fit-card fit-yes reveal">
+          <article class="fit fit-yes reveal">
             <p class="fit-label">É para você se…</p>
-            <ul class="fit-list">
-              <li><span class="fit-mark yes" aria-hidden="true">✓</span><span>Você quer criar seu primeiro produto digital e não sabe por onde começar.</span></li>
-              <li><span class="fit-mark yes" aria-hidden="true">✓</span><span>Quer usar IA para ganhar tempo, mas de um jeito prático e organizado.</span></li>
-              <li><span class="fit-mark yes" aria-hidden="true">✓</span><span>Você tem pouco (ou nenhum) seguidor e quer aprender a vender com conteúdo.</span></li>
-              <li><span class="fit-mark yes" aria-hidden="true">✓</span><span>Prefere um passo a passo direto, em português, sem linguagem complicada.</span></li>
-              <li><span class="fit-mark yes" aria-hidden="true">✓</span><span>Está disposto(a) a aplicar o que aprender, um passo de cada vez.</span></li>
+            <ul>
+              <li><span aria-hidden="true">✓</span> Quer criar seu primeiro produto digital e não sabe por onde começar.</li>
+              <li><span aria-hidden="true">✓</span> Quer usar IA para ganhar tempo, de um jeito prático e organizado.</li>
+              <li><span aria-hidden="true">✓</span> Tem poucos (ou nenhum) seguidor e quer aprender a vender com conteúdo.</li>
+              <li><span aria-hidden="true">✓</span> Prefere um passo a passo direto, em português, sem termos complicados.</li>
+              <li><span aria-hidden="true">✓</span> Está disposto(a) a aplicar, um passo de cada vez.</li>
             </ul>
           </article>
-
-          <article class="fit-card fit-no reveal">
+          <article class="fit fit-no reveal">
             <p class="fit-label">Não é para você se…</p>
-            <ul class="fit-list">
-              <li><span class="fit-mark no" aria-hidden="true">×</span><span>Você procura promessa de dinheiro fácil, rápido ou garantido.</span></li>
-              <li><span class="fit-mark no" aria-hidden="true">×</span><span>Não pretende colocar nada em prática e quer só “mais um material”.</span></li>
-              <li><span class="fit-mark no" aria-hidden="true">×</span><span>Espera resultados sem testar, ajustar e aprender no caminho.</span></li>
+            <ul>
+              <li><span aria-hidden="true">×</span> Procura promessa de dinheiro fácil, rápido ou garantido.</li>
+              <li><span aria-hidden="true">×</span> Não pretende colocar nada em prática e quer só "mais um material".</li>
+              <li><span aria-hidden="true">×</span> Espera resultado sem testar, ajustar e aprender no caminho.</li>
             </ul>
             <p class="fit-note">Sem atalhos mágicos. Só um método honesto que funciona quando você executa.</p>
           </article>
@@ -268,211 +195,111 @@
     </section>
 
     <!-- COMO FUNCIONA -->
-    <section class="section" id="como-funciona">
+    <section class="section section-dark steps-section" id="como-funciona">
       <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow">Como funciona</p>
-          <h2>Simples de começar, <span class="text-accent">fácil de seguir</span></h2>
+        <div class="intro intro-light reveal">
+          <p class="kicker">Como funciona</p>
+          <h2>Três passos. <span>Sem mistério.</span></h2>
         </div>
-
-        <div class="steps-grid">
-          <article class="step-card reveal">
-            <span class="step-num">1</span>
-            <h3>Faça sua inscrição</h3>
-            <p>Garanta seu acesso ao ebook e receba o material completo no seu e-mail.</p>
-          </article>
-          <article class="step-card reveal">
-            <span class="step-num">2</span>
-            <h3>Siga o passo a passo</h3>
-            <p>Aplique o plano de 7 dias: defina seu produto, crie com IA e monte sua oferta.</p>
-          </article>
-          <article class="step-card reveal">
-            <span class="step-num">3</span>
-            <h3>Coloque no ar e divulgue</h3>
-            <p>Publique na Cakto, use os roteiros de conteúdo e faça sua primeira oferta com confiança.</p>
-          </article>
+        <div class="steps">
+          <article class="step reveal"><span>1</span><h3>Garanta seu acesso</h3><p>Escolha a forma de pagamento e receba o material completo no seu e-mail.</p></article>
+          <article class="step reveal"><span>2</span><h3>Siga o plano de 7 dias</h3><p>Defina seu produto, crie com IA e monte sua oferta usando os modelos prontos.</p></article>
+          <article class="step reveal"><span>3</span><h3>Publique e divulgue</h3><p>Coloque no ar na Cakto e use os roteiros de conteúdo para fazer sua primeira oferta.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- ENTREGÁVEIS / O QUE RECEBE -->
-    <section class="section section-ink" id="entregaveis">
+    <!-- ENTREGÁVEIS -->
+    <section class="section section-violet" id="entregaveis">
       <div class="wrap deliver-grid">
         <div class="deliver-copy reveal">
-          <p class="eyebrow">O que você recebe</p>
-          <h2>Não é só um ebook.<br>É um <span class="text-lime">kit de execução.</span></h2>
-          <p class="section-lead">Tudo o que você precisa para sair do zero e colocar seu primeiro produto digital no ar — em um único material.</p>
-
+          <p class="kicker kicker-light">O que você recebe</p>
+          <h2>Não é só um ebook.<br>É um <span>kit de execução.</span></h2>
+          <p class="intro-lead">Tudo o que você precisa para sair do zero e colocar seu primeiro produto digital no ar — organizado em um único material.</p>
           <ul class="deliver-list">
-            <li>
-              <span class="deliver-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 4.5h9l3 3V19a.5.5 0 0 1-.5.5h-12A.5.5 0 0 1 5 19V5a.5.5 0 0 1 .5-.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-              <div><strong>Ebook completo (17 capítulos)</strong><span>Do planejamento à primeira venda, explicado para iniciantes.</span></div>
-            </li>
-            <li>
-              <span class="deliver-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 9 6 12l2 3M16 9l2 3-2 3M13 8l-2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-              <div><strong>+50 prompts prontos de IA</strong><span>Copie, cole e adapte para criar produto, oferta e conteúdo.</span></div>
-            </li>
-            <li>
-              <span class="deliver-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 4v3M17 4v3M5 9h14M6 7h12a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-              <div><strong>Plano de ação de 7 dias</strong><span>Um roteiro diário para sair da ideia e chegar ao produto pronto.</span></div>
-            </li>
-            <li>
-              <span class="deliver-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 8h10M7 12h6M7 16h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/></svg></span>
-              <div><strong>Calendário de conteúdo de 30 dias</strong><span>O que postar para atrair pessoas certas e divulgar sua oferta.</span></div>
-            </li>
-            <li>
-              <span class="deliver-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 11l2 2 4-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M20 12a8 8 0 1 1-2.34-5.66" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-              <div><strong>Checklists e glossário</strong><span>Para você não pular etapas e entender cada termo sem confusão.</span></div>
-            </li>
+            <li><span aria-hidden="true">01</span><div><strong>Ebook completo</strong><p>17 capítulos, 55 páginas, explicados para quem está começando.</p></div></li>
+            <li><span aria-hidden="true">02</span><div><strong>+50 prompts de IA</strong><p>Copie, cole e adapte para criar produto, oferta e conteúdo.</p></div></li>
+            <li><span aria-hidden="true">03</span><div><strong>Plano de ação de 7 dias</strong><p>Um roteiro diário para sair da ideia e chegar ao produto pronto.</p></div></li>
+            <li><span aria-hidden="true">04</span><div><strong>Calendário de 30 dias</strong><p>O que postar para atrair as pessoas certas e divulgar sua oferta.</p></div></li>
+            <li><span aria-hidden="true">05</span><div><strong>Checklists e glossário</strong><p>Para não pular etapas e entender cada termo sem confusão.</p></div></li>
           </ul>
         </div>
-
-        <div class="deliver-visual reveal">
-          <div class="stack">
-            <div class="stack-card stack-card-a">
-              <span class="stack-label">Bônus incluso</span>
-              <strong>50 prompts</strong>
-              <p>de IA prontos para usar</p>
-            </div>
-            <div class="stack-card stack-card-b">
-              <span class="stack-label">Plano prático</span>
-              <strong>7 dias</strong>
-              <p>do zero ao produto pronto</p>
-            </div>
-            <div class="stack-card stack-card-c">
-              <span class="stack-label">Conteúdo</span>
-              <strong>30 dias</strong>
-              <p>de ideias para divulgar</p>
-            </div>
-            <div class="stack-note">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 3 7.4 7 9 4-1.6 7-4.6 7-9V6l-7-3Z" stroke="currentColor" stroke-width="1.6"/></svg>
-              <span>Material direto ao ponto, feito para aplicar.</span>
-            </div>
-          </div>
+        <div class="deliver-art reveal" aria-hidden="true">
+          <div class="art-card art-one"><small>BÔNUS INCLUSO</small><strong>50+</strong><span>prompts prontos</span></div>
+          <div class="art-card art-two"><small>PLANO PRÁTICO</small><strong>7</strong><span>dias de execução</span></div>
+          <div class="art-card art-three"><small>DIVULGAÇÃO</small><strong>30</strong><span>dias de conteúdo</span></div>
+          <div class="art-seal">FEITO<br>PARA<br>APLICAR</div>
         </div>
       </div>
     </section>
+
     <!-- AUTOR -->
-    <section class="section" id="autor">
+    <section class="section section-dark author-section" id="autor">
       <div class="wrap author-grid">
         <div class="author-card reveal">
-          <div class="author-avatar" aria-hidden="true">
-            <span>BS</span>
-          </div>
-          <div class="author-meta">
-            <p class="author-name">Breno Souza</p>
-            <p class="author-handle">Enigma</p>
-          </div>
-          <p class="author-note">Criador do método e do ebook.</p>
+          <div class="author-avatar" aria-hidden="true">E</div>
+          <p class="author-name">Breno Souza</p>
+          <p class="author-handle">Enigma</p>
+          <p class="author-role">Criador do método e do ebook.</p>
         </div>
         <div class="author-copy reveal">
-          <p class="eyebrow">Quem criou</p>
-          <h2>Feito por quem vive o digital na prática</h2>
-          <p class="section-lead">Eu sou o <strong>Breno Souza</strong>, conhecido nas redes como <strong>Enigma</strong>. Criei este guia para organizar, em um único lugar, o caminho que eu gostaria de ter visto quando comecei: simples, direto e possível de aplicar.</p>
-          <p class="author-text">A ideia aqui não é te impressionar com termos difíceis. É te dar clareza para criar seu produto, montar sua oferta e dar os primeiros passos com segurança — usando a tecnologia a seu favor.</p>
-          <div class="author-pillars">
-            <span class="pillar">Clareza</span>
-            <span class="pillar">Praticidade</span>
-            <span class="pillar">Execução</span>
-          </div>
+          <p class="kicker">Quem criou</p>
+          <h2>Feito por quem vive o digital na prática.</h2>
+          <p class="intro-lead">Eu sou o <strong>Breno Souza</strong>, conhecido nas redes como <strong>Enigma</strong>. Criei este guia para organizar, em um só lugar, o caminho que eu gostaria de ter visto quando comecei: simples, direto e possível de aplicar.</p>
+          <p class="author-text">A ideia não é te impressionar com termos difíceis. É te dar clareza para criar seu produto, montar sua oferta e dar os primeiros passos com segurança — usando a tecnologia a seu favor.</p>
+          <div class="author-tags"><span>Clareza</span><span>Praticidade</span><span>Execução</span></div>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="section section-soft" id="faq">
+    <section class="sheet sheet-light faq-section" id="faq">
       <div class="wrap faq-wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow">Perguntas frequentes</p>
-          <h2>Tire suas dúvidas <span class="text-accent">antes de começar</span></h2>
+        <div class="intro reveal">
+          <p class="kicker kicker-dark">Perguntas frequentes</p>
+          <h2>Tire as dúvidas <span>antes de começar.</span></h2>
         </div>
-
         <div class="faq-list">
-          <details class="faq-item reveal">
-            <summary class="faq-q">
-              <span>Para quem este ebook é indicado?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>Para iniciantes que querem criar e vender um produto digital, mas ainda não sabem por onde começar. Também serve para quem já tentou e quer um passo a passo mais organizado.</p></div>
-          </details>
-          <details class="faq-item reveal">
-            <summary class="faq-q">
-              <span>Preciso aparecer ou ter muitos seguidores?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>Não. O guia mostra formas de começar mesmo com audiência pequena e traz estruturas de conteúdo para você atrair as pessoas certas. Aparecer pode ajudar, mas não é obrigatório para dar o primeiro passo.</p></div>
-          </details>
-          <details class="faq-item reveal">
-            <summary class="faq-q">
-              <span>Preciso saber usar inteligência artificial?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>Não. Você vai receber prompts prontos e instruções de como usar. É só copiar, adaptar para a sua realidade e aplicar.</p></div>
-          </details>
-          <details class="faq-item reveal">
-            <summary class="faq-q">
-              <span>Como vou receber o acesso?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>Após a confirmação do pagamento, o acesso é enviado automaticamente para o seu e-mail pela plataforma. É rápido e você pode ler no celular, tablet ou computador.</p></div>
-          </details>
-          <details class="faq-item reveal">
-            <summary class="faq-q">
-              <span>Em quanto tempo consigo aplicar?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>O material traz um plano de 7 dias para você montar e colocar seu produto no ar. O ritmo é seu — o importante é seguir o passo a passo.</p></div>
-          </details>
-          <details class="faq-item reveal">
-            <summary class="faq-q">
-              <span>Isso garante que vou ganhar dinheiro?</span>
-              <span class="faq-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>Não. Nenhum material sério pode garantir resultado financeiro. O que você recebe aqui é um método prático e organizado: os resultados dependem da sua dedicação, do seu nicho e da sua execução.</p></div>
-          </details>
+          <details class="faq-item reveal"><summary>Para quem este ebook é indicado?<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>Para iniciantes que querem criar e vender um produto digital, mas ainda não sabem por onde começar. Também serve para quem já tentou e quer um passo a passo mais organizado.</p></div></details>
+          <details class="faq-item reveal"><summary>Preciso aparecer ou ter muitos seguidores?<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>Não. O guia mostra formas de começar com audiência pequena e traz estruturas de conteúdo para atrair as pessoas certas. Aparecer pode ajudar, mas não é obrigatório.</p></div></details>
+          <details class="faq-item reveal"><summary>Preciso saber usar inteligência artificial?<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>Não. Você recebe prompts prontos e instruções de como usar. É só copiar, adaptar para a sua realidade e aplicar.</p></div></details>
+          <details class="faq-item reveal"><summary>Como vou receber o acesso?<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>Após a confirmação do pagamento, o acesso é enviado automaticamente para o seu e-mail pela plataforma. Você pode ler no celular, tablet ou computador.</p></div></details>
+          <details class="faq-item reveal"><summary>Em quanto tempo consigo aplicar?<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>O material traz um plano de 7 dias para montar e colocar seu produto no ar. O ritmo é seu — o importante é seguir o passo a passo.</p></div></details>
+          <details class="faq-item reveal"><summary>Isso garante que vou ganhar dinheiro?<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>Não. Nenhum material sério pode garantir resultado financeiro. Aqui você recebe um método prático e organizado: os resultados dependem da sua dedicação, do seu nicho e da sua execução.</p></div></details>
         </div>
       </div>
     </section>
 
     <!-- OFERTA FINAL -->
-    <section class="section offer" id="oferta">
+    <section class="offer-section" id="oferta">
       <div class="wrap offer-grid">
         <div class="offer-copy reveal">
-          <p class="eyebrow">A decisão que muda o jogo</p>
-          <h2>Daqui a 7 dias, você pode ter seu produto <span class="text-lime">pronto para vender.</span></h2>
-          <p class="section-lead">Você pode continuar guardando essa ideia na cabeça… ou pegar o mapa pronto e dar o primeiro passo hoje. Simples, direto e no seu ritmo.</p>
+          <p class="kicker">A decisão que muda o jogo</p>
+          <h2>Daqui a 7 dias, você pode ter seu produto <span>pronto para vender.</span></h2>
+          <p class="intro-lead">Você pode continuar guardando essa ideia na cabeça… ou pegar o mapa pronto e dar o primeiro passo hoje. Simples, direto e no seu ritmo.</p>
           <ul class="offer-points">
-            <li><span class="bullet-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>O passo a passo completo: do zero à primeira venda</span></li>
-            <li><span class="bullet-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>50 prompts de IA prontos para copiar e usar</span></li>
-            <li><span class="bullet-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Plano de 7 dias + calendário de conteúdo de 30 dias</span></li>
-            <li><span class="bullet-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Acesso imediato: comece a aplicar hoje mesmo</span></li>
+            <li><span aria-hidden="true">✓</span> O passo a passo completo: do zero à primeira venda</li>
+            <li><span aria-hidden="true">✓</span> 50 prompts de IA prontos para copiar e usar</li>
+            <li><span aria-hidden="true">✓</span> Plano de 7 dias + calendário de 30 dias</li>
+            <li><span aria-hidden="true">✓</span> Acesso imediato para começar ainda hoje</li>
           </ul>
-          <p class="offer-micro">Menos que o preço de um lanche para ter um plano que pode mudar sua forma de ganhar dinheiro na internet.</p>
+          <p class="offer-footnote">Menos que um lanche para ter um plano que pode mudar a forma como você encara a internet.</p>
         </div>
 
-        <div class="offer-card reveal">
-          <p class="offer-card-label">Oferta especial de lançamento</p>
-          <p class="offer-card-name">Do Zero ao Primeiro Produto Digital com IA</p>
-
-          <div class="price-block">
+        <div class="checkout-card reveal">
+          <p class="checkout-tag">OFERTA DE LANÇAMENTO</p>
+          <h3>Do Zero ao Primeiro<br>Produto Digital com IA</h3>
+          <div class="checkout-price">
             <p class="price-old">de <span id="price-old">R$ 97,00</span></p>
             <p class="price-main"><small>por apenas</small> <span id="price-current">R$ 47,00</span></p>
             <p class="price-installments" id="price-installments">ou 10x de R$ 5,58 no cartão</p>
             <p class="price-note" id="price-note">Pagamento único · acesso imediato</p>
           </div>
-
-          <a class="btn btn-primary btn-block btn-pulse" id="buy-btn" href="https://SEU-LINK-DA-CAKTO-AQUI" data-cta="offer">
-            Quero meu acesso agora
-            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <p class="offer-cta-sub">Acesso liberado no e-mail logo após a confirmação.</p>
-
-          <ul class="offer-trust">
-            <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 10V8a6 6 0 1 1 12 0v2" stroke="currentColor" stroke-width="1.6"/><rect x="5" y="10" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/></svg>Pagamento seguro</li>
-            <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Entrega imediata</li>
-            <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z" stroke="currentColor" stroke-width="1.6"/><path d="M8 9h8M8 13h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Leia no celular</li>
-          </ul>
-
+          <a class="btn btn-magenta btn-block btn-lg checkout-btn" id="buy-btn" href="https://SEU-LINK-DA-CAKTO-AQUI" data-cta="offer">Quero meu acesso agora <span class="arrow" aria-hidden="true">→</span></a>
+          <p class="checkout-sub">Acesso liberado no e-mail logo após a confirmação.</p>
+          <div class="checkout-trust">
+            <span>Pagamento seguro</span><span>Entrega imediata</span><span>Leia no celular</span>
+          </div>
           <p class="offer-safe">🔒 Compra processada em ambiente seguro pela Cakto.</p>
         </div>
       </div>
@@ -481,24 +308,18 @@
 
   <div class="mobile-cta" id="mobile-cta" aria-hidden="true">
     <div class="mobile-cta-inner">
-      <div class="mobile-cta-text">
-        <strong id="mobile-price">R$ 47,00</strong>
-        <span>Acesso imediato</span>
-      </div>
-      <a class="btn btn-primary btn-small" href="#oferta" data-cta="mobile">Quero meu acesso</a>
+      <div class="mobile-cta-text"><strong id="mobile-price">R$ 47,00</strong><span>acesso imediato</span></div>
+      <a class="btn btn-magenta btn-sm" href="#oferta" data-cta="mobile">Quero meu acesso <span aria-hidden="true">→</span></a>
     </div>
   </div>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div class="footer-brand">
-        <span class="brand-mark">E</span>
-        <div>
-          <p class="footer-name">Breno Souza <span>|</span> Enigma</p>
-          <p class="footer-copy">© <span id="year"></span> · Todos os direitos reservados.</p>
-        </div>
+        <span class="logo-mark">E</span>
+        <div><p class="footer-name">Breno Souza <span>|</span> Enigma</p><p class="footer-copy">© <span id="year"></span> · Todos os direitos reservados.</p></div>
       </div>
-      <p class="footer-disclaimer">Este produto não garante resultados financeiros. Os resultados variam de acordo com o esforço, dedicação e contexto de cada pessoa. O conteúdo tem finalidade educacional.</p>
+      <p class="footer-disclaimer">Este produto não garante resultados financeiros. Os resultados variam de acordo com o esforço, a dedicação e o contexto de cada pessoa. O conteúdo tem finalidade educacional.</p>
     </div>
   </footer>
 
